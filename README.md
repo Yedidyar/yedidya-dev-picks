@@ -1,3 +1,5 @@
+
+
 # YouTube Learning Channels
 
 A static web app that displays a curated collection of educational YouTube channels for developers, with metadata fetched from the YouTube API.
@@ -20,7 +22,7 @@ A static web app that displays a curated collection of educational YouTube chann
 
    ```bash
    git clone <repository-url>
-   cd youtube-learning-channels
+   cd yedidya-dev-picks
    ```
 
 2. Install dependencies:
